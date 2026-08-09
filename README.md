@@ -8,7 +8,7 @@ Features:
 - Borrow and return books
 - Test cases for validation
 
-Compile:
+Compile::
 g++ main.cpp -o library
 ./library
 
